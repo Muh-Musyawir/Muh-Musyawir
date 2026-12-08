@@ -19,60 +19,58 @@ import { fileURLToPath } from "node:url";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 // [slug simple-icons, warna merek]
+// Disusun mengikuti tumpukan yang benar-benar dipakai di repo, bukan daftar
+// "semua yang pernah dicoba".
 const ICONS = [
-  // bahasa & framework
+  // bahasa
   ["javascript", "#F7DF1E"],
   ["typescript", "#3178C6"],
-  ["php", "#777BB4"],
   ["python", "#3776AB"],
+  ["php", "#777BB4"],
   ["dart", "#0175C2"],
-  ["flutter", "#02569B"],
+  ["cplusplus", "#00599C"],
   ["html5", "#E34F26"],
-  ["css", "#1572B6"],
+  ["css", "#663399"],
+  // web
   ["react", "#61DAFB"],
+  ["nextdotjs", "#E6EDF3"],
   ["vite", "#646CFF"],
+  ["tailwindcss", "#06B6D4"],
+  ["bootstrap", "#7952B3"],
   ["nodedotjs", "#5FA04E"],
   ["npm", "#CB3837"],
-  ["laravel", "#FF2D20"],
-  ["bootstrap", "#7952B3"],
-  ["tailwindcss", "#06B6D4"],
-  // database
-  ["mysql", "#4479A1"],
-  ["mariadb", "#003545"],
+  ["prisma", "#2D3748"],
+  ["vercel", "#E6EDF3"],
+  // data
   ["sqlite", "#003B57"],
   ["postgresql", "#4169E1"],
-  ["mongodb", "#47A248"],
-  ["redis", "#FF4438"],
-  ["firebase", "#FFCA28"],
+  ["mysql", "#4479A1"],
+  ["mariadb", "#003545"],
   ["supabase", "#3FCF8E"],
-  // version control & sistem
-  ["git", "#F05032"],
-  ["github", "#E6EDF3"],
-  ["gitlab", "#FC6D26"],
+  ["sqlalchemy", "#D71F00"],
+  // mobile & desktop
+  ["flutter", "#02569B"],
+  ["android", "#3DDC84"],
+  ["kotlin", "#7F52FF"],
+  ["qt", "#41CD52"],
+  ["cmake", "#064F8C"],
+  ["openjdk", "#F89820"],
+  // infrastruktur
+  ["cloudflare", "#F38020"],
+  ["cloudflareworkers", "#F38020"],
+  ["docker", "#2496ED"],
+  ["nginx", "#009639"],
   ["linux", "#FCC624"],
   ["gnubash", "#4EAA25"],
-  ["vim", "#019733"],
-  // server, cloud, container
-  ["cloudflare", "#F38020"],
-  ["docker", "#2496ED"],
-  ["kubernetes", "#326CE5"],
-  ["apache", "#D22128"],
-  ["nginx", "#009639"],
-  // aplikasi desktop & toolchain
-  ["qt", "#41CD52"],
-  ["cplusplus", "#00599C"],
-  ["openjdk", "#F89820"],
-  ["cmake", "#064F8C"],
-  ["android", "#3DDC84"],
-  ["androidstudio", "#3DDC84"],
-  ["kotlin", "#7F52FF"],
-  ["arduino", "#00979D"],
-  ["raspberrypi", "#A22846"],
-  ["jupyter", "#F37626"],
+  ["githubactions", "#2088FF"],
+  ["git", "#F05032"],
+  ["github", "#E6EDF3"],
+  // alat
+  ["opencv", "#5C3EE8"],
+  ["ffmpeg", "#007808"],
+  ["markdown", "#E6EDF3"],
   ["figma", "#F24E1E"],
   ["postman", "#FF6C37"],
-  ["blender", "#E87D0D"],
-  ["godotengine", "#478CBF"],
 ];
 
 const SIZE = 48;

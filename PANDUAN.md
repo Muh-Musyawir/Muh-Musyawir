@@ -52,12 +52,13 @@ Layanan kartu statistik pihak ketiga sering kena limit. Yang dipakai di README i
 
 | Gambar | Sumber | Status |
 |---|---|---|
-| Header & footer wave | capsule-render | stabil |
-| Teks mengetik | readme-typing-svg | stabil |
+| Header & footer wave | `assets/header.svg`, `assets/footer.svg` (SVG lokal) | selalu tersedia |
+| Ikon stack bergerak | `assets/marquee.svg`, dibuat `tools/build-stack.mjs` | selalu tersedia |
 | Badge & views | shields.io, komarev | stabil |
-| Ikon stack | skillicons.dev | stabil |
 | Kartu statistik | **dibuat sendiri via Actions** | selalu tersedia |
 | Ular kontribusi | **dibuat sendiri via Actions** | selalu tersedia |
+
+Hanya badge views yang masih bergantung layanan luar; sisanya berkas di dalam repo, jadi tidak bisa kena limit atau 404.
 
 Sengaja tidak memakai `github-readme-stats.vercel.app` — saat saya cek, instance publiknya membalas `503`, dan `github-profile-trophy` membalas `402` (sudah berbayar). Dua layanan itu yang paling sering bikin profil tampak rusak.
 
@@ -71,3 +72,17 @@ git add . && git commit -m "update profil" && git push
 ```
 
 Workflow berjalan otomatis setiap push dan setiap 12 jam, jadi angka statistik ikut segar sendiri.
+
+## 7. Menjaga isi tetap jujur
+
+Tabel **Yang sedang dibangun** di README adalah daftar proyek yang benar-benar ada, bukan rencana. Kalau sebuah proyek berhenti atau berubah arah, barisnya dihapus atau diperbarui — lebih baik 8 baris yang akurat daripada 15 baris yang setengahnya sudah mati.
+
+Ikon di **Sedang dipelajari** ikut diperbarui paling tidak setiap kali ada tumpukan baru yang benar-benar dipakai:
+
+```powershell
+# sunting daftar ICONS di dalam tools/build-stack.mjs, lalu:
+node tools/build-stack.mjs
+git add assets/marquee.svg tools/build-stack.mjs && git commit -m "perbarui ikon stack" && git push
+```
+
+Skrip itu mengambil path ikon dari Simple Icons (CC0) dan menanamnya langsung ke SVG, jadi README tidak bergantung pada `skillicons.dev` atau layanan ikon lain.
