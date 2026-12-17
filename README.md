@@ -28,13 +28,4 @@ Tempat saya belajar pemrograman sambil membangun hal-hal kecil — latihan, eksp
 
 <br />
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muh-Musyawir/Muh-Musyawir/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Muh-Musyawir/Muh-Musyawir/output/github-snake.svg" alt="kontribusi" width="100%" />
-</picture>
-
-</div>
-
 <img src="assets/footer.svg" alt="" width="100%" />
